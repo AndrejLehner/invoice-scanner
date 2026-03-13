@@ -1,0 +1,11 @@
+[project]
+name = "invoice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=2.3.3",
+    "pymupdf>=1.27.2",
+    "streamlit>=1.55.0",
+]
